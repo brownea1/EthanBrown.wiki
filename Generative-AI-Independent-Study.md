@@ -28,7 +28,7 @@ The focus of this research is to look into emerging methods for providing a fram
 TODO
 
 ##### Related Papers
-- [*Decodingtrust: A comprehensive assessment of trustworthiness in gpt models](https://arxiv.org/pdf/2306.11698.pdf)
+- *[Decodingtrust: A comprehensive assessment of trustworthiness in gpt models](https://arxiv.org/pdf/2306.11698.pdf)
     - GPT models can be jailbroken to provide untrustworthy information
     - GPT models have "leak[ed] private information in both training data and conversation history"
         - My research could help solve this problem by restricting LLMs access to information based on the current state in a conversational pipeline
