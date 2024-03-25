@@ -19,25 +19,30 @@ The focus of this research is to look into emerging methods for providing a fram
 - Paper claims it has strong applications in tech/ emotional support
 ##### Summary
 - Advantages of DFA-LLM
-    1. More interpretable than other data retrieval methods
-    2. Context Aware Retrieval (TODO)
-    3. Plug-and-play compatibility (TODO)
-    4. Strong Empirical Performance (TODO)
+    1. More interpretable than other data retrieval methods (such as RAG)
+    2. Context Aware Retrieval
+        - This methodology breaks 
+    3. Plug-and-play compatibility
+        - TODO
+    4. Strong Empirical Performance
+        - TODO
 
 ##### Key Takeaways
 TODO
 
 ##### Related Papers
-- *[Decodingtrust: A comprehensive assessment of trustworthiness in gpt models](https://arxiv.org/pdf/2306.11698.pdf)
+- *[DecodingTrust: A comprehensive assessment of trustworthiness in gpt models](https://arxiv.org/pdf/2306.11698.pdf)
     - GPT models can be jailbroken to provide untrustworthy information
     - GPT models have "leak[ed] private information in both training data and conversation history"
         - My research could help solve this problem by restricting LLMs access to information based on the current state in a conversational pipeline
 
-> * = just read the abstract
+> \* = just read the abstract
 
 ---
 ### Paper 2
 
 ## Currently Reading
-### [Chatbot Meets Pipeline: Augment Large Language Model with Definite Finite Automaton](https://arxiv.org/pdf/2402.04411.pdf)
+### [From LLM to Conversational Agent: A Memory Enhanced Architecture
+with Fine-Tuning of Large Language Models
+](https://arxiv.org/pdf/2401.02777.pdf)
 
